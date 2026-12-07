@@ -1,60 +1,161 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex">
-<title>오늘의 여행특가 · 링크 모음</title>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>전문가픽 (@expertpick_kr) · 영상 속 검증템 번호별 바로가기</title>
+<meta name="description" content="피부과 전문의·현직 약사·전문가가 공개 추천한 검증템 번호별 최저가·성분 확인 링크" />
 <style>
-:root{--ink:#10343b;--sub:#2c5a63;--teal:#0b7f8f;--coral:#ff7a66;--bg1:#bfe6f2;--bg2:#ffe3d4}
-@media (prefers-color-scheme:dark){:root{--ink:#f2fafc;--sub:#c5dde2;--bg1:#0e2a31;--bg2:#2a1d1a}}
-*{box-sizing:border-box;margin:0;padding:0}
-body{min-height:100vh;font-family:'Pretendard','Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif;
-color:var(--ink);background:linear-gradient(160deg,var(--bg1),var(--bg2));display:flex;justify-content:center;padding:28px 16px 36px}
-main{width:100%;max-width:520px}
-h1{font-size:26px;font-weight:900;text-align:center}
-.handle{text-align:center;color:var(--sub);font-size:16px;margin-top:4px;font-weight:600}
-.ad{margin-top:22px;border:3px solid var(--coral);background:#fff;color:#10343b;border-radius:16px;padding:16px 18px;font-size:17px;line-height:1.5;font-weight:700}
-.ad b{color:#c4412c;font-size:19px}
-.list{margin-top:22px;display:grid;gap:14px}
-a.link{display:block;background:var(--teal);color:#fff;text-decoration:none;border-radius:16px;padding:18px 20px;font-size:18px;font-weight:800;line-height:1.35}
-a.link small{display:block;font-weight:600;font-size:15px;margin-top:4px}
-a.link:active{transform:scale(.99)}
-h2.sec{margin-top:34px;font-size:22px;font-weight:900;text-align:center}
-a.link.cp{background:#3b5bdb}
-.note{margin-top:22px;font-size:15px;line-height:1.5;color:var(--sub);text-align:center}
+  :root {
+    --bg: #041210;
+    --card: #0a231f;
+    --border: #134e4a;
+    --mint: #34d399;
+    --mint2: #6ee7b7;
+    --gold: #f5d07b;
+    --txt: #ecfdf5;
+    --sub: #a7f3d0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: radial-gradient(circle at top, #0c332c 0%, var(--bg) 52%);
+    color: var(--txt);
+    font-family: -apple-system, BlinkMacSystemFont, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif;
+    min-height: 100vh;
+    padding: 24px 14px 48px;
+  }
+  .wrap { max-width: 480px; margin: 0 auto; }
+  .profile { text-align: center; margin-bottom: 18px; }
+  .avatar {
+    width: 92px; height: 92px; border-radius: 50%;
+    border: 3px solid var(--mint);
+    box-shadow: 0 0 24px rgba(52,211,153,0.28);
+    object-fit: cover;
+  }
+  h1 { margin: 10px 0 4px; font-size: 22px; font-weight: 900; color: #fff; }
+  .handle { color: var(--mint2); font-size: 13px; font-weight: 700; }
+  .bio { color: var(--sub); font-size: 13px; margin: 8px 0 12px; line-height: 1.5; }
+  .sns-row { display: flex; justify-content: center; gap: 8px; margin-bottom: 14px; }
+  .sns-btn {
+    text-decoration: none; font-size: 12px; font-weight: 800;
+    padding: 6px 12px; border-radius: 999px;
+    background: rgba(16,185,129,0.14); color: var(--mint2);
+    border: 1px solid rgba(52,211,153,0.4);
+  }
+  .notice {
+    background: rgba(6,36,31,0.85);
+    border: 1px solid rgba(52,211,153,0.35);
+    border-radius: 12px; padding: 10px 12px;
+    font-size: 11.5px; color: #d1fae5; line-height: 1.5;
+    margin-bottom: 14px; text-align: center;
+  }
+  .search-box {
+    display: flex; gap: 8px; margin-bottom: 14px;
+  }
+  .search-box input {
+    flex: 1; padding: 12px 14px; border-radius: 12px;
+    border: 1.5px solid var(--border); background: #071b18;
+    color: #fff; font-size: 14px; outline: none;
+  }
+  .search-box input:focus { border-color: var(--mint); }
+  .card {
+    display: block; text-decoration: none; color: inherit;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 14px; margin-bottom: 12px;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .card:hover { transform: translateY(-2px); border-color: var(--mint); }
+  .card-top { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .num {
+    background: var(--mint); color: #041d17; font-weight: 900;
+    font-size: 13px; padding: 3px 10px; border-radius: 8px;
+  }
+  .badge {
+    background: #ecfdf5; color: #064e3b; font-weight: 800;
+    font-size: 11px; padding: 2px 8px; border-radius: 6px;
+  }
+  .price {
+    margin-left: auto; font-size: 11px; font-weight: 800;
+    color: var(--gold); border: 1px solid rgba(245,208,123,0.45);
+    padding: 2px 8px; border-radius: 999px;
+  }
+  .pname { font-size: 16px; font-weight: 900; color: #fff; margin-bottom: 4px; }
+  .pdesc { font-size: 12.5px; color: var(--sub); line-height: 1.45; margin-bottom: 10px; }
+  .cta {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    background: linear-gradient(90deg, #10b981, #34d399);
+    color: #031a15; font-weight: 900; font-size: 13.5px;
+    padding: 10px; border-radius: 10px;
+  }
+  .foot {
+    margin-top: 24px; text-align: center;
+    font-size: 11px; color: #6ee7b7; opacity: 0.85; line-height: 1.65;
+  }
+  .foot a { color: var(--gold); text-decoration: none; }
 </style>
 </head>
 <body>
-<main>
-<h1>오늘의 여행특가</h1>
-<p class="handle">@tripdeal.kr · 여행 링크 모음</p>
+<div class="wrap">
+  <div class="profile">
+    <img class="avatar" src="avatar.png" alt="전문가픽" />
+    <h1>전문가픽</h1>
+    <div class="handle">@expertpick_kr · 성분과 근거로 고른 검증템</div>
+    <div class="bio">피부과 전문의 · 현직 약사 · 전문가 추천템<br/>영상 속 [번호]를 누르면 최저가·성분 정보로 바로 이동합니다 🌿</div>
+    <div class="sns-row">
+      <a class="sns-btn" href="https://www.youtube.com/@expertpick_kr/shorts" target="_blank">▶ YouTube 쇼츠</a>
+      <a class="sns-btn" href="https://www.instagram.com/expertpick_kr/" target="_blank">📸 Instagram</a>
+      <a class="sns-btn" href="https://youtu.be/sTPaz_ns40Y" target="_blank">🎬 번호별 쇼룸</a>
+    </div>
+  </div>
 
-<p class="ad"><b>#광고</b><br>아래 링크는 마이리얼트립과 함께하는 마케팅 파트너십 링크이며, 여행자가 구매할 때마다 일정 비율의 <b>수수료를 지급</b>받습니다.</p>
+  <div class="notice">
+    📢 이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받을 수 있습니다.<br/>
+    ⚕️ 소개 내용은 일반 참고용 정보이며 의학적 진단·치료를 대신하지 않습니다.
+  </div>
 
-<div class="list">
-<a class="link" href="https://myrealt.rip/vBdoc4" rel="noopener sponsored">삿포로 비에이·후라노 버스투어 (청의호수)<small>인디고트래블 · 식사비 별도 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/vBdk4c" rel="noopener sponsored">도쿄 후지산 1일 버스투어 (한국어 가이드)<small>센겐공원·가와구치호·오시노 핫카이 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/vBdh49" rel="noopener sponsored">다낭 바나힐 입장권 (왕복 케이블카·골든브릿지)<small>예약 확정 후 취소 불가 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/uqyD8f" rel="noopener sponsored">난카이 라피트 편도 E-티켓<small>간사이공항 ↔ 난바역 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/uqyEd8" rel="noopener sponsored">오사카 주유패스 1일권·2일권<small>디지털권 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/uqyF5d" rel="noopener sponsored">유니버설 스튜디오 재팬 1일권<small>익스프레스 패스·닌텐도 월드 입장권 불포함 · 마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/v3fM7b" rel="noopener sponsored">오사카 아베노 하루카스300 전망대 입장권<small>마이리얼트립으로 이동</small></a>
-<a class="link" href="https://myrealt.rip/v5rB4f" rel="noopener sponsored">후쿠오카 타워 전망대 입장권<small>성인 7,492원 · 이용일 지정 · 마이리얼트립으로 이동</small></a>
+  <div class="search-box">
+    <input id="q" type="text" placeholder="🔍 영상 속 번호(예: 3) 또는 제품명 검색..." oninput="render()" />
+  </div>
+
+  <div id="list"></div>
+
+  <div class="foot">
+    원출처 존중 · CC-BY 공식 콘텐츠 기반 큐레이션<br/>
+    권리·수정·삭제 신속 문의(24시간 이내 처리): <a href="mailto:wonyul01@gmail.com">wonyul01@gmail.com</a><br/>
+    © 2026 전문가픽 (@expertpick_kr)
+  </div>
 </div>
 
-<p class="note">가격과 예약 가능 여부는 날짜와 옵션에 따라 달라지니 마이리얼트립 상품 페이지에서 꼭 확인하세요.</p>
-
-<h2 class="sec">일본 여행 준비물</h2>
-<p class="ad"><b>#광고</b><br>이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 <b>수수료를 제공</b>받습니다.</p>
-
-<div class="list">
-<a class="link cp" href="https://link.coupang.com/a/hMDNV1SnwO" rel="noopener sponsored">일본 돼지코 (220V→110V 변환 플러그) 2개<small>일본 콘센트는 11자형 · 쿠팡으로 이동</small></a>
-<a class="link cp" href="https://link.coupang.com/a/hMDQYd2RX2" rel="noopener sponsored">일본 엔화 동전지갑<small>쌓이는 동전 정리용 · 쿠팡으로 이동</small></a>
-<a class="link cp" href="https://link.coupang.com/a/hMDPqgcUvI" rel="noopener sponsored">여행용 압축팩 10개입<small>캐리어 공간 확보 · 쿠팡으로 이동</small></a>
-</div>
-
-<p class="note">가격과 배송일은 쿠팡 상품 페이지에서 확인하세요.</p>
-</main>
+<script>
+let ITEMS = [];
+async function init() {
+  const res = await fetch('products.json?v=' + Date.now());
+  ITEMS = await res.json();
+  render();
+}
+function render() {
+  const q = (document.getElementById('q').value || '').trim().toLowerCase();
+  const box = document.getElementById('list');
+  const filtered = ITEMS.filter(it => {
+    if (!q) return true;
+    return String(it.num) === q || (it.num + '번').includes(q) ||
+      it.name.toLowerCase().includes(q) || it.desc.toLowerCase().includes(q) || it.badge.toLowerCase().includes(q);
+  });
+  box.innerHTML = filtered.map(it => `
+    <a class="card" href="${it.url}" target="_blank" rel="noopener">
+      <div class="card-top">
+        <span class="num">${it.num}번</span>
+        <span class="badge">${it.badge}</span>
+        <span class="price">${it.price_tag}</span>
+      </div>
+      <div class="pname">${it.name}</div>
+      <div class="pdesc">${it.desc}</div>
+      <div class="cta">🛒 [${it.num}번] 최저가 · 상세정보 바로가기 →</div>
+    </a>
+  `).join('');
+}
+init();
+</script>
 </body>
 </html>
